@@ -1,0 +1,10 @@
+body{margin:0;padding:24px;font-family:Arial,sans-serif;background:#f3f5f8;color:#222}
+main{max-width:700px;margin:0 auto}
+section{margin-top:24px;padding:20px;background:white;border:1px solid #ddd;border-radius:8px}
+label{display:block;margin:12px 0}
+input,textarea{display:block;box-sizing:border-box;width:100%;margin-top:6px;padding:10px;border:1px solid #bbb;border-radius:5px;font:inherit}
+textarea{min-height:90px}
+button{padding:10px 16px;border:0;border-radius:5px;background:#2457a7;color:white;cursor:pointer}
+.comment{margin-top:12px;padding:12px;border:1px solid #ddd;border-radius:6px}
+.comment p{margin-bottom:0}
+.delete-button{margin-top:8px;background:#a52b2b}

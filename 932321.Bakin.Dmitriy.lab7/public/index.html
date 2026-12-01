@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Комментарии к постам</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Комментарии к постам</h1>
+    <p>Добавление, просмотр и удаление комментариев.</p>
+
+    <section>
+      <h2>Добавить комментарий</h2>
+      <form id="comment-form">
+        <label>ID поста<input id="post-id" type="number" min="0" value="1" required></label>
+        <label>Автор<input id="author" type="text" required></label>
+        <label>Текст комментария<textarea id="content" required></textarea></label>
+        <button type="submit">Добавить</button>
+      </form>
+      <p id="message"></p>
+    </section>
+
+    <section>
+      <h2>Комментарии</h2>
+      <label>Фильтр по ID поста (пусто — показать все)
+        <input id="filter-post-id" type="number" min="0">
+      </label>
+      <button id="load-button" type="button">Загрузить</button>
+      <div id="comments"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
