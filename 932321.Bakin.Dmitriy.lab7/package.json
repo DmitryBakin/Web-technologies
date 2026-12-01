@@ -1,0 +1,1 @@
+{"name":"comments-api","version":"1.0.0","description":"Лабораторная работа №7 — вариант 6","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"better-sqlite3":"^11.8.1","express":"^4.21.2"}}
