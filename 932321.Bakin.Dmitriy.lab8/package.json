@@ -1,0 +1,20 @@
+{
+  "name": "personal-budget-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учёт личных финансов: доходы, расходы и баланс на Express и SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check database/db.js && node --check database/seed.js && node --check routes/transactions.js && node --check public/js/app.js",
+    "seed": "node database/seed.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "13.2.0",
+    "express": "5.1.0"
+  }
+}
